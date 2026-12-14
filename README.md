@@ -1,6 +1,6 @@
 ![DAGAGA82D 的像素夜景，戴著耳機的工程師和小機器人一起看夜景](art/night-shift.png)
 
-## <img src="art/avatar.png" width="48" height="48" align="middle" alt=""> 嗨，我是凃炤宇
+## <img src="art/avatar.png" width="21" height="21" align="absmiddle" alt=""> 嗨，我是凃炤宇
 
 我喜歡玩遊戲，也喜歡自己動手做。下面兩款遊戲都是我和 AI 一起開發的，點遊戲名稱就能在瀏覽器裡試玩。
 
