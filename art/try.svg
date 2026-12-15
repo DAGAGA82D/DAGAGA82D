@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="30" viewBox="0 0 62 30">
+  <title>試玩</title>
+  <path fill="#62e8d5" stroke="#269c94" d="M4 .5h54v3h3.5v23H58v3H4v-3H.5v-23H4z"/>
+  <path fill="#0b2434" d="M10 8h2v2h3v2h3v2h3v2h-3v2h-3v2h-3v2h-2z"/>
+  <text x="26" y="20" fill="#0b2434" font-family="PingFang TC,Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="14" font-weight="700">試玩</text>
+</svg>

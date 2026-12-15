@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="30" viewBox="0 0 80 30">
+  <title>原始碼</title>
+  <path fill="#20334d" stroke="#6484a9" d="M4 .5h72v3h3.5v23H76v3H4v-3H.5v-23H4z"/>
+  <path d="m12 11-4 4 4 4m8-8 4 4-4 4m-3-11-3 14" stroke="#83d7ff" fill="none" stroke-width="2"/>
+  <text x="31" y="20" fill="#e4f6ff" font-family="PingFang TC,Microsoft JhengHei,Noto Sans CJK TC,sans-serif" font-size="14" font-weight="700">原始碼</text>
+</svg>

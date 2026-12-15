@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" width="300" height="270" shape-rendering="crispEdges">
+  <title>戴著耳機的維修機器人在寫遊戲</title>
+  <style>
+    #eyes{transform-origin:65px 39px;animation:blink 4.8s infinite}
+    #head{animation:nod 3.2s steps(2) infinite}
+    #keys{animation:tap .65s steps(2) infinite}
+    #dot{animation:pulse 1.3s steps(2) infinite}
+    #steam{animation:drift 2.4s steps(5) infinite}
+    @keyframes blink{0%,41%,46%,100%{transform:scaleY(1)}43%,44%{transform:scaleY(.15)}}
+    @keyframes nod{0%,48%,100%{transform:translateY(0)}58%,85%{transform:translateY(2px)}}
+    @keyframes tap{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+    @keyframes pulse{50%{opacity:.28}}
+    @keyframes drift{0%{opacity:0}40%{opacity:.8}100%{opacity:0;transform:translate(2px,-7px)}}
+    @media(prefers-reduced-motion:reduce){#eyes,#head,#keys,#dot,#steam{animation:none}}
+  </style>
+  <defs>
+    <path id="star" d="M0 3h3V0h1v3h3v1H4v3H3V4H0Z"/>
+  </defs>
+  <g fill="#64c9ff"><use href="#star" x="14" y="28"/><use href="#star" x="86" y="17"/></g>
+  <g fill="#f5ac62"><use href="#star" x="29" y="17"/><path d="M9 47h2v2H9zM40 25h2v2h-2zM92 40h2v2h-2z"/></g>
+  <path fill="#1b264b" d="M57 52h20v4h5v16H53V57h4zM55 74h7v10h-7zM78 74h6v10h-6z"/>
+  <path fill="#7992c3" d="M59 54h17v4h3v12H55V58h4z"/>
+  <path fill="#37a6cf" d="M61 55h10v6H61z"/><path fill="#192949" d="M61 61h10v6H61z"/>
+  <g id="head">
+    <path fill="#192949" d="M67 13h2v11h-2zM65 10h6v6h-6zM55 22h25v2h4v4h3v21h-4v4h-5v2H54v-2h-5v-4h-3V29h3v-4h6z"/>
+    <path fill="#ff9952" d="M66 11h4v4h-4z"/>
+    <path fill="#9db2dc" d="M54 27h26v3h4v18h-4v3h-5v2H55v-2h-4v-4h-3V32h3v-3h3z"/>
+    <path fill="#e1f5ff" d="M55 26h19v2h5v5h2v14h-4v3H53v-2h-3V31h3v-3h2z"/>
+    <path fill="#1a294c" d="M53 32h19v2h4v12h-3v2H52v-2h-2V35h3z"/>
+    <path fill="#0a1930" d="M53 35h20v10H53z"/>
+    <g id="eyes" fill="#53f8ed"><path d="M55 37h3v6h-3zM66 37h3v6h-3z"/></g>
+    <path fill="#fff" d="M55 28h16v2H55z"/><path fill="#ff9076" d="M52 44h5v1h-5zM68 44h4v1h-4z"/>
+    <path fill="#172144" d="M47 35v-7h3v-5h5v-3h23v2h5v4h3v8h3v12h-3v3h-8v-3h-2V34h4v-8h-5v-2H56v2h-4v4h-2v5z"/>
+    <path fill="#5969b7" d="M53 24h3v-2h21v2h4v3h2v7h-2v-6h-3v-3h-3v-2H56v2h-3zM79 35h7v11h-7z"/>
+    <path fill="#98a8ff" d="M80 35h5v2h-5v7h-2v-7h2z"/><path fill="#66f6f1" d="M82 39h3v4h-3z"/>
+  </g>
+  <path fill="#212746" d="M9 68h84v8H9zM13 76h6v9h-6zM83 76h6v9h-6z"/>
+  <path fill="#c57960" d="M10 69h82v4H10z"/><path fill="#ffbb86" d="M11 69h80v1H11z"/>
+  <path fill="#1b2847" d="M19 42h31l8 24h14v3H25z"/>
+  <path fill="#6584c0" d="M21 44h27l7 22H28z"/><path fill="#a2bdf6" d="M21 44h27v1H21zM28 65h27v1H28z"/>
+  <path fill="#d7f8ff" d="M33 54h8v2h-8zM35 52h2v6h-2zM43 54h2v2h-2z"/>
+  <path id="dot" fill="#51ffda" d="M30 62h4v1h-4z"/>
+  <g id="keys"><path fill="#182c52" d="M60 61h4v-2h10v7H60z"/><path fill="#d9f5ff" d="M62 62h4v-2h6v5H62z"/></g>
+  <path fill="#192949" d="M11 58h12v11H11v-2H7v-7h4z"/><path fill="#ffa76b" d="M12 59h10v9H12zM9 62h3v3H9z"/>
+  <path fill="#794846" d="M13 59h8v2h-8z"/><path fill="#ffe1ae" d="M13 62h2v4h-2z"/>
+  <path id="steam" fill="#97bdcf" d="M15 56v-4h-2v-4h2v3h2v5zM19 54v-5h1v5z"/>
+</svg>

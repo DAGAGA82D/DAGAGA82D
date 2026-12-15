@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 34" width="121" height="34">
+  <title>TypeScript</title>
+  <defs><g id="tile"><path fill="#1b2848" d="M2 0h16v1h1v1h1v16h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/><path fill="#819cca" d="M2 1h16v1H2zM1 2h1v15H1z"/><path fill="#465784" d="M2 17h16v2H2zM18 2h1v15h-1z"/><path fill="#0b1a32" d="M3 3h14v13H3z"/></g></defs>
+  <rect x="0.5" y="1.5" width="120" height="31" rx="5" fill="#122238" stroke="#405778"/>
+  <g transform="translate(5 7)" shape-rendering="crispEdges"><use href="#tile"/><path fill="#75baff" d="M3 7h6v1H7v6H5V8H3zM11 7h5v1h-5zM10 8h1v2h-1zM11 10h4v1h-4zM15 11h1v2h-1zM10 13h5v1h-5z"/></g>
+  <text x="30" y="22" font-size="13" font-weight="600" fill="#e0edff" font-family="Menlo, Consolas, Liberation Mono, monospace">TypeScript</text>
+</svg>
