@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123 34" width="123" height="34">
+  <title>C#、SQL</title>
+  <defs><g id="tile"><path fill="#1b2848" d="M2 0h16v1h1v1h1v16h-1v1h-1v1H2v-1H1v-1H0V2h1V1h1z"/><path fill="#819cca" d="M2 1h16v1H2zM1 2h1v15H1z"/><path fill="#465784" d="M2 17h16v2H2zM18 2h1v15h-1z"/><path fill="#0b1a32" d="M3 3h14v13H3z"/></g></defs>
+  <g>
+  <rect x="0.5" y="1.5" width="54" height="31" rx="5" fill="#122238" stroke="#405778"/>
+  <g transform="translate(5 7)" shape-rendering="crispEdges"><use href="#tile"/><path fill="#ccabff" d="M5 6h4v2H6v4h3v2H5v-1H4V7h1zM11 6h1v2h2V6h1v2h1v1h-1v2h1v1h-1v2h-1v-2h-2v2h-1v-2h-1v-1h1V9h-1V8h1zm1 3v2h2V9z"/></g>
+  <text x="30" y="22" font-size="13" font-weight="600" fill="#e0edff" font-family="Menlo, Consolas, Liberation Mono, monospace">C#</text>
+  </g>
+  <g transform="translate(59 0)">
+  <rect x="0.5" y="1.5" width="63" height="31" rx="5" fill="#122238" stroke="#405778"/>
+  <g transform="translate(5 7)" shape-rendering="crispEdges"><use href="#tile"/><path fill="#77d7ff" d="M6 4h8v1h2v2h-2v1H6V7H4V5h2zM4 8h2v1h8V8h2v3h-2v1H6v-1H4zM4 12h2v1h8v-1h2v2h-2v1H6v-1H4z"/></g>
+  <text x="30" y="22" font-size="13" font-weight="600" fill="#e0edff" font-family="Menlo, Consolas, Liberation Mono, monospace">SQL</text>
+  </g>
+</svg>
