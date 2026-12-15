@@ -8,7 +8,7 @@
 
 我是凃炤宇，做過 Modbus 設備通訊和圖控整合。這兩款網頁遊戲是我和 AI 一起做的。
 
-I'm Zhaoyu, a communications software engineer in Taiwan. I built these browser games with AI.
+I'm Zhaoyu, a communications software engineer in Taiwan, with experience in Modbus device communication and HMI/SCADA integration. I built these browser games with AI.
 
 <a id="games"></a>
 
