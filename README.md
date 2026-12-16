@@ -20,7 +20,7 @@ I'm Zhaoyu, a communications software engineer in Taiwan, with experience in Mod
 
 維修機器人會自動開火。你負責閃彈幕、挑技能，用一條命闖過十關。
 
-<a href="https://zhaoyu-portfolio-epu.pages.dev/survival/"><img src="./art/try.svg" align="absmiddle" width="62" height="30" alt="試玩" title="試玩《零號防線》"></a> <a href="https://github.com/DAGAGA82D/zero-line-defense"><img src="./art/source.svg" align="absmiddle" width="80" height="30" alt="原始碼" title="查看《零號防線》原始碼"></a>
+<a href="https://zhaoyu-portfolio-epu.pages.dev/survival/"><img src="./art/try.svg" align="absmiddle" width="62" height="30" alt="試玩" title="試玩《零號防線》"></a> <a href="https://github.com/DAGAGA82D/zero-line-defense"><img src="./art/source.svg" align="absmiddle" width="80" height="30" alt="原始碼" title="查看《零號防線》原始碼"></a> <a href="https://github.com/DAGAGA82D/zero-line-defense/releases/tag/v1.0.0"><img src="./art/release-v1.0.0.svg" align="absmiddle" width="84" height="30" alt="《零號防線》正式版 v1.0.0" title="查看《零號防線》v1.0.0 發布說明與下載原始碼"></a>
 
 <a href="https://zhaoyu-portfolio-epu.pages.dev/survival/" title="試玩《零號防線》"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/zero-line.png"><img src="./art/zero-line.gif" width="800" alt="零號防線實機畫面，鐵壁在冷卻站閃避首領的扇形彈幕和地板放電"></picture></a>
 
@@ -30,7 +30,7 @@ I'm Zhaoyu, a communications software engineer in Taiwan, with experience in Mod
 
 姊姊失蹤十二年後，寄來一封約你在朱橋見面的信。戴上耳機，留意身後的腳步聲。
 
-<a href="https://surp.mdfkyu063.workers.dev/"><img src="./art/try.svg" align="absmiddle" width="62" height="30" alt="試玩" title="試玩《霧隱｜返山》"></a> <a href="https://github.com/DAGAGA82D/fog-return"><img src="./art/source.svg" align="absmiddle" width="80" height="30" alt="原始碼" title="查看《霧隱｜返山》原始碼"></a>
+<a href="https://surp.mdfkyu063.workers.dev/"><img src="./art/try.svg" align="absmiddle" width="62" height="30" alt="試玩" title="試玩《霧隱｜返山》"></a> <a href="https://github.com/DAGAGA82D/fog-return"><img src="./art/source.svg" align="absmiddle" width="80" height="30" alt="原始碼" title="查看《霧隱｜返山》原始碼"></a> <a href="https://github.com/DAGAGA82D/fog-return/releases/tag/v1.0.0"><img src="./art/release-v1.0.0.svg" align="absmiddle" width="84" height="30" alt="《霧隱｜返山》正式版 v1.0.0" title="查看《霧隱｜返山》v1.0.0 發布說明與下載原始碼"></a>
 
 <a href="https://surp.mdfkyu063.workers.dev/" title="試玩《霧隱｜返山》"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./art/fog-return.jpg"><img src="./art/fog-return.gif" width="800" alt="霧隱｜返山實機畫面，沿著石燈籠照亮的山路穿過鳥居"></picture></a>
 

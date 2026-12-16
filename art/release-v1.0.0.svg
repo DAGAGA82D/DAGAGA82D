@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="30" viewBox="0 0 84 30">
+  <title>正式版 v1.0.0</title>
+  <path fill="#20334d" stroke="#6484a9" d="M4 .5h76v3h3.5v23H80v3H4v-3H.5v-23H4z"/>
+  <path fill="#83d7ff" fill-rule="evenodd" d="M8 7h10v2h2v2h2v2h2v4h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2H8z M11 10v4h4v-4z"/>
+  <text x="29" y="20" fill="#e4f6ff" font-family="Menlo,Consolas,monospace" font-size="13" font-weight="700">v1.0.0</text>
+</svg>
